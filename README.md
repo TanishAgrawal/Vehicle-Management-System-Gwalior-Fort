@@ -2,6 +2,10 @@
 
 This project is a computer-vision based vehicle management and lane-control system for the Gwalior Fort. It detects and tracks vehicles from two camera feeds (upstream and downstream), monitors movement across virtual boundary lines, and decides traffic-light state logic in real time. The Python app communicates these decisions to an Arduino over serial so physical LEDs/signals can be controlled. If a vehicle crosses during a red state, the frame is cropped and saved as evidence in the `jumper_image/` folder.
 
+## Logic of the system
+
+![Logic for the system](./images/Logic.png)
+
 ## Installation
 
 ### 1) Clone the project
